@@ -97,7 +97,7 @@ if(form)form.addEventListener("submit",e=>{
  document.getElementById("lead-project").value=[
   "Brand: Western Electrical Engineering, PLLC","Company: "+v("company"),"State: "+v("state"),
   "Project type: "+v("service"),"Location: "+v("address"),"Deadline: "+v("deadline"),
-  "Budget: "+v("budget"),"Project scope: "+v("description"),"Traffic: "+(source||"Unspecified")
+  "Budget: "+v("budget"),"Project scope: "+v("description"),"Form page: "+location.pathname,"Traffic: "+(source||"Unspecified")
  ].join("\n");
  // Mark the pending submission so conversion can be reported only after a return to
  // the first-party confirmation page. The external Google Apps Script intake
